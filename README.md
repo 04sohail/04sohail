@@ -130,7 +130,7 @@ I build **AI products that reach production**. I am a Software Engineer (AI/ML) 
 </td>
 <td width="50%" valign="top">
 <img src="https://img.shields.io/badge/SaaS_Analytics-1D4ED8?style=flat-square" alt="SaaS Analytics" />
-<h3>AimSight</h3>
+<h3><a href="https://aimsight.io">AimSight</a></h3>
 <p><b>Multimodal AI analytics platform</b></p>
 <ul>
 <li>Feedback from text, images, video and voice</li>
