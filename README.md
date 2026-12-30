@@ -91,80 +91,65 @@ I build **AI products that reach production**. I am a Software Engineer (AI/ML) 
 
 ## Professional Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<img src="https://img.shields.io/badge/Healthcare-0F766E?style=flat-square" alt="Healthcare" />
-<h3>Theranostics</h3>
-<p><b>Genomic-report chatbot</b></p>
-<ul>
-<li>27B model served with vLLM on an A100 GPU</li>
-<li>Gene knowledge graph with 4.05M nodes</li>
-<li>Citation validation and patient-answer safety layer</li>
-</ul>
-<p><code>vLLM</code> <code>FastAPI</code> <code>DuckDB</code></p>
-</td>
-<td width="50%" valign="top">
-<img src="https://img.shields.io/badge/Enterprise_AI-6D28D9?style=flat-square" alt="Enterprise AI" />
-<h3>Avelon</h3>
-<p><b>AI assistant, MCP integrations and AR audit</b></p>
-<ul>
-<li>Read-only Airtable, Apollo and Drive integrations</li>
-<li>Verifiable answers with hybrid retrieval</li>
-<li>Audit pipeline with 7 AI agents</li>
-</ul>
-<p><code>MCP</code> <code>pgvector</code> <code>Multi-agent</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="https://img.shields.io/badge/HR_Analytics-B45309?style=flat-square" alt="HR Analytics" />
-<h3>HR Suite</h3>
-<p><b>Chatbot-driven dashboard builder</b></p>
-<ul>
-<li>Dashboards built through chat</li>
-<li>The AI never writes SQL</li>
-<li>Row-level security and 270+ tests</li>
-</ul>
-<p><code>Claude</code> <code>LangChain</code> <code>FastAPI</code></p>
-</td>
-<td width="50%" valign="top">
-<img src="https://img.shields.io/badge/SaaS_Analytics-1D4ED8?style=flat-square" alt="SaaS Analytics" />
-<h3><a href="https://aimsight.io">AimSight</a></h3>
-<p><b>Multimodal AI analytics platform</b></p>
-<ul>
-<li>Feedback from text, images, video and voice</li>
-<li>Talk-to-your-data assistant with RAG</li>
-<li>Deployed in US and EU regions</li>
-</ul>
-<p><code>GPT-4.1</code> <code>LangChain</code> <code>Nginx</code></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<img src="https://img.shields.io/badge/Azure_Marketplace-0078D4?style=flat-square" alt="Azure Marketplace" />
-<h3>HealthfulAI</h3>
-<p><b>Healthcare LLM assistant</b></p>
-<ul>
-<li>Built on a fine-tuned LLM</li>
-<li>React admin panel</li>
-<li>Helped launch it on the Azure Marketplace</li>
-</ul>
-<p><code>Fine-tuning</code> <code>React</code> <code>Azure</code></p>
-</td>
-<td width="50%" valign="top">
-<img src="https://img.shields.io/badge/Education-BE185D?style=flat-square" alt="Education" />
-<h3>Learn Your Way</h3>
-<p><b>AI study platform</b></p>
-<ul>
-<li>PDFs into text lessons and mind maps</li>
-<li>Audio lessons with text-to-speech</li>
-<li>Google Slides generation</li>
-</ul>
-<p><code>LLMs</code> <code>TTS</code> <code>Google Slides</code></p>
-</td>
-</tr>
-</table>
+### Theranostics
+
+<img src="https://img.shields.io/badge/Healthcare-0F766E?style=flat-square" alt="Healthcare" /> &nbsp;**Genomic-report chatbot**
+
+- Deployed a 27B Qwen model on a RunPod A100 (80 GB) with vLLM behind FastAPI.
+- Integrated HoloNET, a gene knowledge graph (4.05M nodes, 38.6M edges, DuckDB), and PaperClip paper search (1,336 files) with citation validation.
+- Profiled model-serving latency (~2 s vs 78.5 s for 64 tokens), found input-dependent layer routing to be the bottleneck and selected a vLLM-compatible setup.
+- Built a patient-answer safety layer (reading grade, banned phrases, no added claims), raising released answers from 0/6 to 4/29. Tested on 16 reports and 60 scenarios.
+
+`Qwen` `vLLM` `FastAPI` `DuckDB` `RunPod`
+
+### <a href="https://aveloncashflow.com/">Avelon</a>
+
+<img src="https://img.shields.io/badge/Enterprise_AI-6D28D9?style=flat-square" alt="Enterprise AI" /> &nbsp;**AI assistant, MCP integrations and AR audit**
+
+- Integrated Airtable, Apollo and Google Drive through MCP, read-only by design, with allow-lists and secret redaction.
+- Built a two-step agent with verifiable answers (citations, word-for-word quotes, SQL counts) that refuses what it cannot verify.
+- Built hybrid retrieval (pgvector and full-text with rank fusion) with per-query access control.
+- Built a multi-agent AR audit pipeline: a deterministic Python engine plus 7 AI agents, with number-guard and reviewer-model validation.
+
+`MCP` `pgvector` `Python` `Multi-agent`
+
+### HR Suite
+
+<img src="https://img.shields.io/badge/HR_Analytics-B45309?style=flat-square" alt="HR Analytics" /> &nbsp;**Chatbot-driven dashboard builder**
+
+- Built a Grafana-style dashboard builder driven by chat, where the AI builds cards in parallel on a drag-and-resize grid, with undo and redo, through a FastAPI SSE service.
+- Designed it so the AI never writes SQL: generic Python tools follow a JSON config that whitelists tables and columns.
+- Secured it with proposal-only edits, three layers of validation, a read-only database login, row-level security and rate limits. 270+ tests.
+
+`Claude` `LangChain` `FastAPI` `SSE`
+
+### <a href="https://aimsight.io">AimSight</a>
+
+<img src="https://img.shields.io/badge/SaaS_Analytics-1D4ED8?style=flat-square" alt="SaaS Analytics" /> &nbsp;**Multimodal AI analytics platform**
+
+- Built the AI layer for feedback across text, images, video and voice.
+- Built the JEDi talk-to-your-data assistant and a production RAG pipeline.
+- Deployed in US and EU regions behind Nginx with region-based routing.
+
+`LangChain` `GPT-4.1` `RAG` `Nginx`
+
+### HealthfulAI
+
+<img src="https://img.shields.io/badge/Azure_Marketplace-0078D4?style=flat-square" alt="Azure Marketplace" /> &nbsp;**Healthcare LLM assistant**
+
+- Built an assistant on a fine-tuned LLM with a React admin panel.
+- Helped launch it on the Azure Marketplace.
+
+`LLM Fine-tuning` `React` `Azure`
+
+### Learn Your Way
+
+<img src="https://img.shields.io/badge/Education-BE185D?style=flat-square" alt="Education" /> &nbsp;**AI study platform**
+
+- Trained models that turn PDFs into text lessons and mind maps.
+- Added text-to-speech audio lessons and Google Slides generation.
+
+`LLMs` `TTS` `Google Slides`
 
 ---
 
