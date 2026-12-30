@@ -91,7 +91,7 @@ I build **AI products that reach production**. I am a Software Engineer (AI/ML) 
 
 ## Professional Projects
 
-### Theranostics
+### <a href="https://dev-theranostics-dna.teamtalentelgia.com/">Theranostics</a>
 
 <img src="https://img.shields.io/badge/Healthcare-0F766E?style=flat-square" alt="Healthcare" /> &nbsp;**Genomic-report chatbot**
 
@@ -113,7 +113,7 @@ I build **AI products that reach production**. I am a Software Engineer (AI/ML) 
 
 `MCP` `pgvector` `Python` `Multi-agent`
 
-### HR Suite
+### <a href="https://app.ipfcshoes.com/">HR Suite</a>
 
 <img src="https://img.shields.io/badge/HR_Analytics-B45309?style=flat-square" alt="HR Analytics" /> &nbsp;**Chatbot-driven dashboard builder**
 
@@ -133,7 +133,7 @@ I build **AI products that reach production**. I am a Software Engineer (AI/ML) 
 
 `LangChain` `GPT-4.1` `RAG` `Nginx`
 
-### HealthfulAI
+### <a href="https://healthai.teamtalentelgia.com/">HealthfulAI</a>
 
 <img src="https://img.shields.io/badge/Azure_Marketplace-0078D4?style=flat-square" alt="Azure Marketplace" /> &nbsp;**Healthcare LLM assistant**
 
@@ -142,7 +142,7 @@ I build **AI products that reach production**. I am a Software Engineer (AI/ML) 
 
 `LLM Fine-tuning` `React` `Azure`
 
-### Learn Your Way
+### <a href="https://staging-ai.orionstem.com/">Learn Your Way</a>
 
 <img src="https://img.shields.io/badge/Education-BE185D?style=flat-square" alt="Education" /> &nbsp;**AI study platform**
 
