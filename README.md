@@ -91,67 +91,99 @@ I build **AI products that reach production**. I am a Software Engineer (AI/ML) 
 
 ## Professional Projects
 
-- **Genomic-report assistant:** served a 27B model with vLLM, with citation validation and a patient-answer safety layer.
-- **Enterprise AI assistant:** read-only MCP integrations, hybrid retrieval with access control and a multi-agent audit pipeline.
-- **Chat-driven dashboard builder:** AI creates dashboards through controlled tools, without writing SQL.
-- **Multimodal analytics platform:** AI over text, images, video and voice, deployed in US and EU regions.
-- **HealthfulAI:** healthcare LLM assistant; helped launch it on the Azure Marketplace.
-- **AI study platform:** turns PDFs into lessons, mind maps, audio and slides.
-
----
-
-## Featured Projects
-
-### [3D House Walkthrough Skill](https://github.com/04sohail/3d-house-skill-sk)
-
-<a href="https://house-plan-claude.onrender.com/"><img src="https://raw.githubusercontent.com/04sohail/3d-house-skill-sk/main/docs/living.png" width="100%" alt="3D walkthrough of a furnished living room" /></a>
-
-An open-source Claude Code skill that turns a house plan into a 3D walkthrough website with real dimensions.<br />
-**Python · Blender · Three.js** &nbsp;|&nbsp; [Source](https://github.com/04sohail/3d-house-skill-sk) · [Live demo](https://house-plan-claude.onrender.com/)
-
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/04sohail/LAP-MOB-NETWORKING">SyncDrop</a></h3>
-<p>Serverless file sharing between laptops and phones over local WiFi.</p>
-<p><code>Flutter</code> <code>UDP</code> <code>P2P</code></p>
+<img src="https://img.shields.io/badge/Healthcare-0F766E?style=flat-square" alt="Healthcare" />
+<h3>Theranostics</h3>
+<p><b>Genomic-report chatbot</b></p>
+<ul>
+<li>27B model served with vLLM on an A100 GPU</li>
+<li>Gene knowledge graph with 4.05M nodes</li>
+<li>Citation validation and patient-answer safety layer</li>
+</ul>
+<p><code>vLLM</code> <code>FastAPI</code> <code>DuckDB</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/04sohail/GIT-DIFF-PROJECT">Git Diff Viewer</a></h3>
-<p>Browser tool to compare two Git branches, with syntax highlighting and no dependencies.</p>
-<p><code>Python</code> <code>JavaScript</code> <code>Docker</code></p>
+<img src="https://img.shields.io/badge/Enterprise_AI-6D28D9?style=flat-square" alt="Enterprise AI" />
+<h3>Avelon</h3>
+<p><b>AI assistant, MCP integrations and AR audit</b></p>
+<ul>
+<li>Read-only Airtable, Apollo and Drive integrations</li>
+<li>Verifiable answers with hybrid retrieval</li>
+<li>Audit pipeline with 7 AI agents</li>
+</ul>
+<p><code>MCP</code> <code>pgvector</code> <code>Multi-agent</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/04sohail/TALK-TO-AI">Talk to AI</a></h3>
-<p>Voice conversation with a locally running language model.</p>
-<p><code>Next.js</code> <code>FastAPI</code> <code>Ollama</code> <code>Whisper</code></p>
+<img src="https://img.shields.io/badge/HR_Analytics-B45309?style=flat-square" alt="HR Analytics" />
+<h3>HR Suite</h3>
+<p><b>Chatbot-driven dashboard builder</b></p>
+<ul>
+<li>Dashboards built through chat</li>
+<li>The AI never writes SQL</li>
+<li>Row-level security and 270+ tests</li>
+</ul>
+<p><code>Claude</code> <code>LangChain</code> <code>FastAPI</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/04sohail/INTELLIDOC-CHATBOT">IntelliDoc Chatbot</a></h3>
-<p>Question answering over uploaded documents using RAG.</p>
-<p><code>Python</code> <code>LangChain</code> <code>RAG</code></p>
+<img src="https://img.shields.io/badge/SaaS_Analytics-1D4ED8?style=flat-square" alt="SaaS Analytics" />
+<h3>AimSight</h3>
+<p><b>Multimodal AI analytics platform</b></p>
+<ul>
+<li>Feedback from text, images, video and voice</li>
+<li>Talk-to-your-data assistant with RAG</li>
+<li>Deployed in US and EU regions</li>
+</ul>
+<p><code>GPT-4.1</code> <code>LangChain</code> <code>Nginx</code></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/04sohail/VOICE-BOT">Voice Bot</a></h3>
-<p>Voice assistant application, packaged with Docker.</p>
-<p><code>Python</code> <code>Docker</code></p>
+<img src="https://img.shields.io/badge/Azure_Marketplace-0078D4?style=flat-square" alt="Azure Marketplace" />
+<h3>HealthfulAI</h3>
+<p><b>Healthcare LLM assistant</b></p>
+<ul>
+<li>Built on a fine-tuned LLM</li>
+<li>React admin panel</li>
+<li>Helped launch it on the Azure Marketplace</li>
+</ul>
+<p><code>Fine-tuning</code> <code>React</code> <code>Azure</code></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/04sohail/ShopNow">ShopNow</a></h3>
-<p>E-commerce application with authentication, products and cart.</p>
-<p><code>React</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
+<img src="https://img.shields.io/badge/Education-BE185D?style=flat-square" alt="Education" />
+<h3>Learn Your Way</h3>
+<p><b>AI study platform</b></p>
+<ul>
+<li>PDFs into text lessons and mind maps</li>
+<li>Audio lessons with text-to-speech</li>
+<li>Google Slides generation</li>
+</ul>
+<p><code>LLMs</code> <code>TTS</code> <code>Google Slides</code></p>
 </td>
 </tr>
 </table>
 
-### More Projects
+---
+
+## Personal and Open-Source Projects
+
+**[3D House Walkthrough Skill](https://github.com/04sohail/3d-house-skill-sk)**: an open-source Claude Code skill that turns a house plan into a 3D walkthrough website. [Live demo](https://house-plan-claude.onrender.com/)
+
+<details>
+<summary><b>Show 20 more repositories</b></summary>
+<br />
 
 | Project | Description |
 | :--- | :--- |
+| [SyncDrop](https://github.com/04sohail/LAP-MOB-NETWORKING) | Serverless file sharing between laptops and phones over local WiFi. |
+| [Git Diff Viewer](https://github.com/04sohail/GIT-DIFF-PROJECT) | Browser tool to compare two Git branches, with syntax highlighting and no dependencies. |
+| [Talk to AI](https://github.com/04sohail/TALK-TO-AI) | Voice conversation with a locally running language model. |
+| [IntelliDoc Chatbot](https://github.com/04sohail/INTELLIDOC-CHATBOT) | Question answering over uploaded documents using RAG. |
+| [Voice Bot](https://github.com/04sohail/VOICE-BOT) | Voice assistant application, packaged with Docker. |
+| [ShopNow](https://github.com/04sohail/ShopNow) | E-commerce application with authentication, products and cart. |
 | [Sign Language AI](https://github.com/04sohail/SL-PROJECT) | Proof of concept for sign-language AI with 3D characters |
 | [User Management](https://github.com/04sohail/USER-MANAGEMENT) | User management application in TypeScript |
 | [Weather App](https://github.com/04sohail/WEATHER-APP) | Weather lookup application in TypeScript |
@@ -159,13 +191,6 @@ An open-source Claude Code skill that turns a house plan into a 3D walkthrough w
 | [To-Do App](https://github.com/04sohail/TO-DO-APP) | Task manager in JavaScript |
 | [NGINX Load Balancer Sandbox](https://github.com/04sohail/LOAD-BALANCERS-LEARNING) | Compare load-balancing algorithms with Docker Compose |
 | [CI/CD Pipeline](https://github.com/04sohail/CI-CD-Learning) | Python app with a Jenkins pipeline, tests and Docker |
-
-<details>
-<summary><b>Data analysis and learning repositories</b></summary>
-<br />
-
-| Project | Description |
-| :--- | :--- |
 | [Play Store Analysis](https://github.com/04sohail/EDA-PLAYSTORE-ANALYSIS) | Exploratory analysis of Google Play Store data |
 | [AtliQ Reports](https://github.com/04sohail/AtliQ-Reports) | Sales and finance reports |
 | [Football ML](https://github.com/04sohail/football-ML) | Machine learning notebooks on football data |
